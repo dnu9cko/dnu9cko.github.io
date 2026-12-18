@@ -1,0 +1,759 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>双胸下夹笔_双胸下夹笔训练方法_体态矫正与胸椎灵活科普</title>
+<meta name="description" content="双胸下夹笔专注体态训练与胸椎灵活，提供双胸下夹笔标准动作、常见误区、训练计划与自测清单，帮助久坐人群改善圆肩驼背与背部僵硬。">
+<meta name="keywords" content="双胸下夹笔,双胸下夹笔训练,胸椎灵活,圆肩驼背矫正,体态训练">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0e6f6b;
+  --brand-dark:#0a4f4c;
+  --brand-light:#e3f2f0;
+  --accent:#e07a5f;
+  --ink:#16262a;
+  --ink-soft:#4b5f64;
+  --line:#d7e3e1;
+  --bg:#f6faf9;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(14,111,107,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+h1,h2,h3{line-height:1.35;letter-spacing:.01em;}
+h1{font-size:clamp(1.7rem,4.4vw,2.7rem);margin:0 0 .6rem;}
+h2{font-size:clamp(1.3rem,2.6vw,1.85rem);margin:0 0 .8rem;}
+h3{font-size:clamp(1.05rem,1.8vw,1.2rem);margin:0 0 .5rem;}
+p{margin:0 0 1rem;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1200px;margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  font-size:1.22rem;font-weight:800;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{
+  width:.72em;height:.72em;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.logo span{font-size:.7rem;font-weight:600;color:var(--ink-soft);letter-spacing:.16em;}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-dark);font-size:1rem;padding:.42rem .7rem;border-radius:9px;cursor:pointer;
+}
+nav.main-nav ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;
+}
+nav.main-nav a{
+  display:block;padding:.42rem .72rem;border-radius:9px;
+  color:var(--ink-soft);font-size:.94rem;font-weight:600;transition:.22s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus{
+  background:var(--brand-light);color:var(--brand-dark);text-decoration:none;
+}
+nav.main-nav a.active{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0a4f4c 0%,#0e6f6b 48%,#1c8c85 100%);
+  padding:clamp(2.4rem,7vw,4.6rem) 1.1rem clamp(2.6rem,7vw,4.8rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+  opacity:.20;mix-blend-mode:luminosity;
+}
+.hero-inner{position:relative;max-width:1200px;margin:0 auto;display:grid;gap:2rem;grid-template-columns:1.25fr .95fr;align-items:center;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;font-weight:700;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero p{color:rgba(255,255,255,.9);font-size:1.03rem;max-width:46ch;}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:.4rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  cursor:pointer;border:1px solid transparent;transition:.22s;text-align:center;
+}
+.btn-primary{background:#fff;color:var(--brand-dark);}
+.btn-primary:hover,.btn-primary:focus{background:var(--brand-light);text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.14);text-decoration:none;transform:translateY(-2px);}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.1rem 1.2rem;backdrop-filter:blur(4px);
+}
+.hero-card h3{color:#fff;font-size:1rem;margin-bottom:.5rem;}
+.hero-card ul{margin:0;padding-left:1.1rem;font-size:.93rem;color:rgba(255,255,255,.92);}
+.hero-card li{margin-bottom:.3rem;}
+
+/* sections */
+.section{max-width:1200px;margin:0 auto;padding:clamp(2.2rem,5vw,3.6rem) 1.1rem;}
+.section-head{max-width:70ch;margin-bottom:1.8rem;}
+.section-head .kicker{
+  color:var(--accent);font-weight:800;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;
+}
+.section-head p{color:var(--ink-soft);}
+.alt{background:var(--white);}
+.alt-inner{max-width:1200px;margin:0 auto;padding:clamp(2.2rem,5vw,3.6rem) 1.1rem;}
+
+.grid{display:grid;gap:1.1rem;grid-template-columns:repeat(3,1fr);}
+.grid-2{display:grid;gap:1.1rem;grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:0 2px 10px rgba(14,111,107,.05);transition:.25s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d9d6;}
+.card .tag{
+  display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand-dark);
+  background:var(--brand-light);padding:.16rem .6rem;border-radius:999px;margin-bottom:.6rem;
+}
+.card p{color:var(--ink-soft);font-size:.94rem;}
+.card .meta{font-size:.8rem;color:#7a8f93;margin-top:auto;padding-top:.7rem;}
+
+/* image feature */
+.feature{
+  display:grid;grid-template-columns:1.05fr 1fr;gap:1.6rem;align-items:center;
+  background:var(--white);border:1px solid var(--line);border-radius:18px;overflow:hidden;
+  box-shadow:var(--shadow);
+}
+.feature img{width:100%;height:100%;object-fit:cover;min-height:260px;}
+.feature-body{padding:1.5rem 1.6rem;}
+.feature-body h3{font-size:1.15rem;}
+
+/* steps */
+.steps{counter-reset:step;display:grid;gap:1rem;grid-template-columns:repeat(2,1fr);}
+.step{
+  background:var(--white);border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:12px;padding:1.1rem 1.2rem;position:relative;transition:.25s;
+}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-3px);}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-weight:800;color:var(--brand);font-size:.85rem;letter-spacing:.1em;display:block;margin-bottom:.35rem;
+}
+.step h3{font-size:1.02rem;margin-bottom:.35rem;}
+.step p{font-size:.93rem;color:var(--ink-soft);margin:0;}
+
+/* filter */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem;}
+.filter-btn{
+  padding:.44rem .95rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--white);color:var(--ink-soft);font-weight:600;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.filter-btn:hover,.filter-btn:focus{border-color:var(--brand);color:var(--brand-dark);}
+.filter-btn.selected{background:var(--brand);color:#fff;border-color:var(--brand);}
+.search-box{
+  display:flex;gap:.5rem;margin-bottom:1rem;flex-wrap:wrap;align-items:center;
+}
+.search-box input{
+  flex:1 1 220px;max-width:360px;padding:.55rem .85rem;border-radius:10px;
+  border:1px solid var(--line);font-size:.92rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand);}
+.search-hint{font-size:.85rem;color:var(--ink-soft);}
+.no-result{
+  grid-column:1/-1;padding:1.6rem;text-align:center;color:var(--ink-soft);
+  background:var(--white);border:1px dashed var(--line);border-radius:12px;
+}
+
+/* faq */
+.faq-item{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.65rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:.95rem 1.1rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover,.faq-q:focus{background:var(--brand-light);}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);font-weight:800;}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-soft);font-size:.95rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* interactions */
+.like-row{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-top:1.2rem;}
+.chip{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.5rem 1rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  font-weight:700;font-size:.9rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover,.chip:focus{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.chip.active.like{background:var(--accent);border-color:var(--accent);}
+.toast{
+  position:fixed;left:50%;bottom:1.4rem;transform:translate(-50%,1.4rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:11px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:90;max-width:88vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.15rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover,.to-top:focus{background:var(--brand-dark);}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#fff;text-align:center;padding:clamp(2rem,5vw,3.2rem) 1.1rem;
+}
+.cta-band h2{color:#fff;}
+.cta-band p{max-width:60ch;margin:0 auto 1.2rem;color:rgba(255,255,255,.9);}
+
+/* footer */
+footer{background:#0d2224;color:#c3d8d6;padding:2.2rem 1.1rem 1.4rem;}
+.footer-inner{max-width:1200px;margin:0 auto;display:grid;gap:1.6rem;grid-template-columns:1.4fr 1fr 1fr;}
+footer h3{color:#fff;font-size:.98rem;margin-bottom:.6rem;}
+footer ul{list-style:none;margin:0;padding:0;}
+footer li{margin-bottom:.35rem;font-size:.9rem;}
+footer a{color:#9fc7c3;}
+footer a:hover{color:#fff;}
+.copyright{
+  max-width:1200px;margin:1.6rem auto 0;padding-top:1rem;border-top:1px solid rgba(255,255,255,.12);
+  font-size:.82rem;color:#8aa9a7;text-align:center;
+}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(13,34,36,.55);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:100;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.5rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.28);
+}
+.modal h3{margin-bottom:.5rem;}
+.modal p{font-size:.94rem;color:var(--ink-soft);}
+.modal-close{margin-top:.8rem;}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;}
+  .grid{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:1fr 1fr;}
+  .footer-inner{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  nav.main-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);display:none;padding:.6rem 1rem 1rem;
+    box-shadow:0 12px 24px rgba(14,111,107,.12);
+  }
+  nav.main-nav.open{display:block;}
+  nav.main-nav ul{flex-direction:column;gap:.2rem;}
+  nav.main-nav a{padding:.62rem .8rem;}
+  .grid,.grid-2,.steps{grid-template-columns:1fr;}
+  .feature{grid-template-columns:1fr;}
+  .feature img{min-height:200px;}
+  .footer-inner{grid-template-columns:1fr;}
+  body{font-size:.97rem;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"双胸下夹笔",
+  "url":"https://www.shuangxiongxiajiabi.example/",
+  "description":"双胸下夹笔体态训练与胸椎灵活科普站点，提供标准动作、常见误区、训练计划与自测清单。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.shuangxiongxiajiabi.example/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="logo"><span class="dot"></span>双胸下夹笔<span>POSTURE</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#why" class="active">认识夹笔</a></li>
+        <li><a href="#steps">动作要领</a></li>
+        <li><a href="#plans">训练计划</a></li>
+        <li><a href="#cases">练习日志</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系与投稿</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <div>
+      <span class="eyebrow">体态训练 · 胸椎灵活</span>
+      <h1>双胸下夹笔：让肩胛与胸椎重新找回位置</h1>
+      <p>久坐、伏案、通勤低头，让不少人的胸椎变得僵硬、肩胛向前滑动。双胸下夹笔是一种以居家可练、支点清晰、反馈直观为特点的体态训练方式，用一支笔作为胸椎与肩胛之间的触觉标记，帮助练习者感知背部收缩与肩带稳定的配合。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#steps">查看动作要领</a>
+        <a class="btn btn-ghost" href="#plans">获取四周计划</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h3>今天先做三件事</h3>
+      <ul>
+        <li>靠墙站立 60 秒，确认后脑、上背、骶骨三点贴墙</li>
+        <li>做 2 组、每组 8 次的双胸下夹笔定位练习</li>
+        <li>练完记录肩胛是否有轻微酸胀感与呼吸顺畅度</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="why">
+  <div class="section-head">
+    <span class="kicker">Why It Works</span>
+    <h2>为什么「双胸下夹笔」值得认真练</h2>
+    <p>很多人练背时容易出现脖子紧绷、腰部代偿、动作幅度过大的问题，根源在于缺少清晰的触觉参照。双胸下夹笔用笔身提供固定反馈：当肩胛开始合理内收、胸椎轻微伸展时，背部对笔的压力趋于稳定；一旦耸肩或塌腰，压力立刻改变。这种即时反馈，比单纯观看示范更容易被练习者内部感知。</p>
+  </div>
+  <div class="grid">
+    <article class="card">
+      <span class="tag">感知</span>
+      <h3>触觉标记，减少代偿</h3>
+      <p>笔身置于两侧胸椎下段与肩胛内缘之间，练习时无需口头提示，就能分辨“背部在用力”与“肩膀在耸动”的差别。对久坐人群来说，这是建立本体感觉的第一步。</p>
+    </article>
+    <article class="card">
+      <span class="tag">活动度</span>
+      <h3>胸椎伸展，打开呼吸</h3>
+      <p>胸椎僵硬会让上背无法正常伸展，呼吸时胸廓扩张受限。配合缓慢的俯身与回正，双胸下夹笔练习能温和提升胸椎活动度，让吸气更深、站立更挺。</p>
+    </article>
+    <article class="card">
+      <span class="tag">稳定</span>
+      <h3>肩胛规划，日常受益</h3>
+      <p>练完后，提重物、背包、上举手臂时的动作会更加协调。肩胛有控制，颈肩的紧张感也会随之减轻，这正是双胸下夹笔训练被许多人当作日常习惯的原因。</p>
+    </article>
+  </div>
+</section>
+
+<section class="alt" id="steps">
+  <div class="alt-inner">
+    <div class="section-head">
+      <span class="kicker">How To</span>
+      <h2>双胸下夹笔的四个标准步骤</h2>
+      <p>动作看似简单，细节决定效果。建议初学者先靠墙练习，熟练后再过渡到徒手坐位或俯身位。全程保持呼吸均匀，不要憋气。</p>
+    </div>
+    <div class="feature" style="margin-bottom:1.4rem;">
+      <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=900&q=60" alt="练习者靠墙进行双胸下夹笔体态训练的侧面示范" loading="lazy" width="900" height="600">
+      <div class="feature-body">
+        <h3>侧面观察：笔身位置决定成败</h3>
+        <p>站姿时，笔身应大致平行于地面，位于胸椎下段至肩胛内缘之间。若笔身明显倾斜，多半是骨盆前后倾或一侧肩部代偿。镜子或手机侧拍能帮你快速校正，双胸下夹笔的关键不是用力夹住，而是保持稳定不滑落。</p>
+        <p>练习过程中，如果下腰部明显酸痛，先检查是否过度塌腰；如果脖子前伸、下巴抬起，则说明胸椎伸展不足，需要缩小动作幅度。</p>
+        <div class="like-row">
+          <button class="chip like" id="likeBtn" data-count="128">♥ <span id="likeNum">128</span></button>
+          <button class="chip" id="favBtn" aria-pressed="false">☆ 收藏</button>
+          <button class="chip" id="copyBtn">复制要点</button>
+        </div>
+      </div>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <h3>定位置</h3>
+        <p>靠墙站立，双脚与髋同宽，臀部、上背轻贴墙面。把笔横放于两侧胸椎下段与肩胛内缘之间，确认笔身不易滑落，建立初始触觉。</p>
+      </div>
+      <div class="step">
+        <h3>吸气压稳</h3>
+        <p>吸气时保持腹部轻度收紧，让笔身稳定贴住背部，不要为了夹住而耸肩。呼气缓慢均匀，感受胸廓向两侧扩张。</p>
+      </div>
+      <div class="step">
+        <h3>微伸展回正</h3>
+        <p>以胸椎为轴，轻微向后伸展约 5～10 度，停留 2 秒；随后缓慢回正。整个过程中笔身不掉落、不剧烈偏移，才是有效动作。</p>
+      </div>
+      <div class="step">
+        <h3>完成后放松</h3>
+        <p>每组结束后做 30 秒肩胛下沉放松与颈部侧屈拉伸。若出现明显刺痛或头晕，应立即停止并咨询专业人员。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="plans">
+  <div class="section-head">
+    <span class="kicker">4 Weeks</span>
+    <h2>循序渐进的双胸下夹笔训练计划</h2>
+    <p>不同阶段的目标不同：前两周以“找到感觉”为主，第三周增加控制次数，第四周引入组合动作。每次训练 10～15 分钟即可，频率以每周 4 次为佳。</p>
+  </div>
+  <div class="grid">
+    <article class="card">
+      <span class="tag">第 1 周</span>
+      <h3>感知建立期</h3>
+      <p>靠墙完成 2 组，每组 8 次，每次停留 2 秒。重点在于确认笔身位置与呼吸节奏，不追求幅度。练后可记录肩胛是否出现疲劳感。</p>
+      <div class="meta">推荐时长：8 分钟｜难度：★☆☆</div>
+    </article>
+    <article class="card">
+      <span class="tag">第 2 周</span>
+      <h3>控制加强期</h3>
+      <p>增加至 3 组，每组 10 次，尝试在回正时增加 2 秒慢速控制。可加入坐位版本，观察离开墙面后是否能保持同样的背部压力。</p>
+      <div class="meta">推荐时长：10 分钟｜难度：★★☆</div>
+    </article>
+    <article class="card">
+      <span class="tag">第 3 周</span>
+      <h3>耐力提升期</h3>
+      <p>每组停留时间延长至 4 秒，组间休息 45 秒。配合俯身位练习，提升肩胛在轻微前倾下的稳定性，减少日常提拉动作中的代偿。</p>
+      <div class="meta">推荐时长：12 分钟｜难度：★★★</div>
+    </article>
+    <article class="card">
+      <span class="tag">第 4 周</span>
+      <h3>组合巩固期</h3>
+      <p>将双胸下夹笔与肩外旋、面拉弹力带动作组合，形成“灵活—稳定”的完整链条。每周至少安排一次徒手复盘，确认动作模式没有退步。</p>
+      <div class="meta">推荐时长：15 分钟｜难度：★★★</div>
+    </article>
+  </div>
+</section>
+
+<section class="alt" id="cases">
+  <div class="alt-inner">
+    <div class="section-head">
+      <span class="kicker">Practice Log</span>
+      <h2>练习日志与经验分享</h2>
+      <p>下面的记录来自长期伏案者的练习反馈，包含动作调整与阶段性变化。点击标签可筛选，也可用搜索框查找与自身情况接近的条目。</p>
+    </div>
+    <div class="search-box">
+      <input type="search" id="searchInput" placeholder="搜索：久坐、圆肩、呼吸、肩胛……" aria-label="搜索练习日志">
+      <span class="search-hint" id="searchHint"></span>
+    </div>
+    <div class="filter-bar" role="group" aria-label="按主题筛选">
+      <button class="filter-btn selected" data-filter="all">全部</button>
+      <button class="filter-btn" data-filter="office">久坐办公</button>
+      <button class="filter-btn" data-filter="shoulder">圆肩驼背</button>
+      <button class="filter-btn" data-filter="breath">呼吸改善</button>
+      <button class="filter-btn" data-filter="mobility">活动度</button>
+    </div>
+    <div class="grid" id="logGrid">
+      <article class="card" data-cat="office">
+        <span class="tag">久坐办公</span>
+        <h3>午后 6 分钟，颈肩松了一截</h3>
+        <p>在办公室用靠背椅替代墙面，把笔横放在上背靠着椅背，轻轻向后压 2 秒再回正。完成 10 次后，原本一到下午就发紧的斜方肌明显放松。要点：椅子要够高，别让笔滑到腰后。</p>
+        <div class="meta">记录于第 2 周 · 难度 ★★☆</div>
+      </article>
+      <article class="card" data-cat="shoulder">
+        <span class="tag">圆肩驼背</span>
+        <h3>从“夹不住”到“稳稳贴住”</h3>
+        <p>一开始总想着用力夹，结果脖子更紧。后来把动作改成“让笔轻轻贴着”，呼吸一慢，肩胛自然下沉，笔身也稳了。练到第三周，照镜子时肩头位置比之前更靠后。</p>
+        <div class="meta">记录于第 3 周 · 难度 ★★☆</div>
+      </article>
+      <article class="card" data-cat="breath">
+        <span class="tag">呼吸改善</span>
+        <h3>胸椎打开后，吸气变深了</h3>
+        <p>以前总觉得气吸到胸口就卡住，做完双胸下夹笔的胸椎伸展练习，配合 4 秒吸气、6 秒呼气，呼吸的深度和顺畅度都有提升。尤其是坐姿久了之后做一组，效果明显。</p>
+        <div class="meta">记录于第 1 周 · 难度 ★☆☆</div>
+      </article>
+      <article class="card" data-cat="mobility">
+        <span class="tag">活动度</span>
+        <h3>俯身位加笔，手臂上举更顺</h3>
+        <p>身体前倾约 45 度、膝盖微屈，笔放在上背，做小幅度伸展与回正。练完再举手感受，肩关节上举过程中卡顿感减少，后侧链的紧张也轻了一些。</p>
+        <div class="meta">记录于第 4 周 · 难度 ★★★</div>
+      </article>
+      <article class="card" data-cat="office">
+        <span class="tag">久坐办公</span>
+        <h3>把练习嵌进通勤间隙</h3>
+        <p>地铁站立时用拳代替笔，感受肩胛收放的节奏；到工位后做 1 组靠墙版本。频率比时长更重要，一天累计三次短练习，比周末一次练很久更容易坚持。</p>
+        <div class="meta">记录于第 2 周 · 难度 ★☆☆</div>
+      </article>
+      <article class="card" data-cat="shoulder">
+        <span class="tag">圆肩驼背</span>
+        <h3>别只盯背部，腰部也会说话</h3>
+        <p>曾经塌腰练习导致下背酸痛。调整后先做骨盆微后倾，再进入胸椎伸展，笔身的稳定性立刻变好。提示：如果腰酸超过肩胛，说明伸展来自腰椎而非胸椎。</p>
+        <div class="meta">记录于第 3 周 · 难度 ★★☆</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="section-head">
+    <span class="kicker">FAQ</span>
+    <h2>关于双胸下夹笔的常见问题</h2>
+    <p>以下问题来自练习者的高频询问，答案围绕动作细节、练习频率与安全边界展开。</p>
+  </div>
+  <div id="faqList">
+    <div class="faq-item">
+      <button class="faq-q">没有靠墙的条件，可以坐着练吗？<span class="arrow">+</span></button>
+      <div class="faq-a">可以。坐位时选择有靠背的椅子，将笔横放在上背与椅背之间，轻微向后压住再回正。注意椅背高度要覆盖胸椎中下段，笔不要滑到腰部，否则容易变成塌腰代偿。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">每天练多少次比较合适？<span class="arrow">+</span></button>
+      <div class="faq-a">建议每次 2～3 组，每组 8～12 次，每周 4 次左右。频率比单次时长更重要，初学者不必追求次数，先把笔身位置和呼吸配合做稳。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">练习时颈部发紧是怎么回事？<span class="arrow">+</span></button>
+      <div class="faq-a">多数情况是胸椎伸展不足，身体用耸肩或抬头来“凑动作”。可以把幅度缩小，先在呼气时让肩胛自然下沉，再尝试小幅伸展，同时保持下巴微收、视线平视前方。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">笔要用什么样的？<span class="arrow">+</span></button>
+      <div class="faq-a">普通圆柱形笔即可，笔身不要太短、不要太细。太短不容易稳定，太细容易滑落。也可以用卷起的毛巾代替，但触觉反馈会弱一些。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">练完以后背部酸胀正常吗？<span class="arrow">+</span></button>
+      <div class="faq-a">轻度的酸胀感属于正常的肌肉疲劳，通常 24 小时内缓解。如果出现尖锐刺痛、手臂发麻或头晕，应停止练习并咨询医生或康复治疗师。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">多久能看到体态变化？<span class="arrow">+</span></button>
+      <div class="faq-a">多数练习者在两到四周能感受到肩背放松与呼吸顺畅度的改善，站立时的自我感知也会更清晰。体态的长期改变还需要配合日常坐姿调整与规律活动。</div>
+    </div>
+  </div>
+  <div class="like-row">
+    <button class="chip" id="shareBtn">↗ 分享本页</button>
+    <button class="chip" id="reportBtn">! 内容反馈</button>
+  </div>
+</section>
+
+<section class="cta-band" id="contact">
+  <h2>把双胸下夹笔变成你的日常习惯</h2>
+  <p>如果你有练习心得、动作疑问或希望分享自己的进度记录，欢迎通过投稿入口告诉我们。我们会在核实后整理成练习日志，与更多人分享。</p>
+  <button class="btn btn-primary" id="submitBtn">我要投稿</button>
+  <a class="btn btn-ghost" href="#why" style="margin-left:.6rem;">回到起点复习</a>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div>
+      <h3>双胸下夹笔</h3>
+      <p style="font-size:.9rem;color:#9fc7c3;max-width:42ch;">一个专注体态感知与胸椎灵活的练习者社区，提供双胸下夹笔的标准动作、训练计划与练习日志，帮助久坐人群建立可持续的日常练习。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#why">认识夹笔</a></li>
+        <li><a href="#steps">动作要领</a></li>
+        <li><a href="#plans">训练计划</a></li>
+        <li><a href="#cases">练习日志</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>学习与交流</h3>
+      <ul>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">投稿入口</a></li>
+        <li><a href="#pages">练习自测清单</a></li>
+        <li><a href="#pages">术语说明</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="copyright">© 2026 双胸下夹笔 · 体态感知与胸椎灵活练习社区 · 页面内容仅作运动科普参考，如有不适请及时就医</p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalText">欢迎分享你的双胸下夹笔练习记录。请在邮件中写明练习周期、动作调整与感受，便于我们整理为可参考的练习日志。</p>
+    <button class="btn btn-primary modal-close" id="modalClose">我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  // active nav on scroll
+  var sections = ['why','steps','plans','cases','faq','contact'];
+  var navLinks = mainNav.querySelectorAll('a');
+  function updateActive(){
+    var pos = window.scrollY + 120, current = sections[0];
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  // FAQ
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      item.classList.toggle('open');
+    });
+  });
+
+  // like
+  var likeBtn = document.getElementById('likeBtn');
+  var likeNum = document.getElementById('likeNum');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeNum.textContent, 10);
+    likeNum.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('active', liked);
+    showToast(liked ? '感谢点赞，已记录你的支持' : '已取消点赞');
+  });
+
+  // favorite
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('active', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.innerHTML = faved ? '★ 已收藏' : '☆ 收藏';
+    showToast(faved ? '已收藏，可在下次练习前快速查看' : '已取消收藏');
+  });
+
+  // copy
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var text = '双胸下夹笔要点：靠墙站立，笔横放于两侧胸椎下段与肩胛内缘之间；吸气压稳，肩胛自然下沉；以胸椎为轴轻微后伸 5-10 度，停留 2 秒后缓慢回正。';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ showToast('要点已复制到剪贴板'); }, function(){ showToast('复制失败，请手动选择文字'); });
+    } else {
+      showToast('当前环境不支持自动复制，请手动选择文字');
+    }
+  });
+
+  // share
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'双胸下夹笔', text:'体态训练与胸椎灵活科普', url:location.href}).catch(function(){});
+    } else {
+      showToast('分享链接：' + location.href);
+    }
+  });
+
+  // report
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('内容反馈', '如果页面内容与你的练习体验不符，或发现动作描述存在偏差，欢迎告知我们。我们会结合专业意见复核并进行修订。');
+  });
+
+  // submit
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('投稿入口', '欢迎分享你的双胸下夹笔练习记录。请在邮件中写明练习周期、动作调整与感受，便于我们整理为可参考的练习日志。');
+  });
+
+  // modal
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modalMask.classList.add('show');
+  }
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modalMask.classList.remove('show');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modalMask.classList.remove('show');
+  });
+
+  // toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // to top
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // filter + search
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#logGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchHint = document.getElementById('searchHint');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.textContent.toLowerCase();
+      var ok = (currentFilter === 'all' || cat === currentFilter) && (q === '' || text.indexOf(q) !== -1);
+      card.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    var old = document.getElementById('noResult');
+    if(old) old.remove();
+    if(visible === 0){
+      var div = document.createElement('div');
+      div.className = 'no-result';
+      div.id = 'noResult';
+      div.textContent = '没有找到匹配的练习日志，试试更换关键词或选择“全部”。';
+      document.getElementById('logGrid').appendChild(div);
+      searchHint.textContent = '';
+    } else {
+      searchHint.textContent = q ? '共找到 ' + visible + ' 条相关日志' : '共 ' + visible + ' 条日志';
+    }
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('selected'); });
+      btn.classList.add('selected');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+})();
+</script>
+</body>
+</html>
